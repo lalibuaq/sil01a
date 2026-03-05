@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_sil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_01a_sil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 514181,
+  "files": [
+    "3.png",
+    "favicon.ico",
+    "gavilan-resized.jpg",
+    "gavilan.mp3",
+    "guacamaya-resized.jpg",
+    "guacamaya.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "loro-resized.jpg",
+    "loro.mp3",
+    "paloma-resized.jpg",
+    "paloma.mp3",
+    "prelit_01a_sil.jclic",
+    "prelit_01a_sil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tortola-resized.jpg",
+    "tortola.mp3",
+    "tucan-resized.jpg",
+    "tucan.mp3"
+  ]
+}
